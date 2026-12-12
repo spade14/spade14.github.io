@@ -1,0 +1,42 @@
+/* ---------- 牌型图 ---------- */
+.bh-hand-fig, .bh-deal-fig { margin: 1.4rem 0; }
+.bh-hand-fig figcaption, .bh-deal-fig figcaption { font-size: .85rem; color: var(--secondary); margin-top: .5rem; text-align: center; }
+.bh-hand { display: inline-block; font-variant-numeric: tabular-nums; line-height: 1.45; }
+.bh-hand-fig .bh-hand { padding: .6rem .9rem; border: 1px solid var(--border); border-radius: 8px; background: var(--entry); }
+.bh-line { white-space: nowrap; }
+.bh-suit { display: inline-block; width: 1.2em; }
+.bh-cards { letter-spacing: .04em; }
+.bh-s, .bh-c { color: var(--primary); }
+.bh-h, .bh-d { color: #d0312d; }
+.dark .bh-h, .dark .bh-d { color: #ff6b66; }
+
+.bh-deal {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-areas: ". n ." "w t e" ". s .";
+  gap: .5rem;
+  max-width: 30rem;
+  margin: 0 auto;
+  font-size: clamp(13px, 3.4vw, 16px);
+  align-items: center;
+}
+.bh-deal .bh-seat { min-width: 0; }
+.bh-deal .bh-seat-n { grid-area: n; justify-self: center; }
+.bh-deal .bh-seat-s { grid-area: s; justify-self: center; }
+.bh-deal .bh-seat-w { grid-area: w; justify-self: start; }
+.bh-deal .bh-seat-e { grid-area: e; justify-self: end; }
+.bh-name { font-size: .75em; color: var(--secondary); }
+.bh-table {
+  grid-area: t; justify-self: center; position: relative;
+  width: min(6.5em, 100%); aspect-ratio: 1; border: 1px solid var(--border); border-radius: 6px;
+  background: var(--entry); font-size: .8em; color: var(--secondary);
+}
+.bh-table span { position: absolute; }
+.bh-tn { top: 4%; left: 50%; transform: translateX(-50%); }
+.bh-ts { bottom: 4%; left: 50%; transform: translateX(-50%); }
+.bh-tw { left: 6%; top: 50%; transform: translateY(-50%); }
+.bh-te { right: 6%; top: 50%; transform: translateY(-50%); }
+
+/* 公式和表格在手机上可横向滚动 */
+.katex-display { overflow-x: auto; overflow-y: hidden; }
+.post-content table { display: block; overflow-x: auto; }

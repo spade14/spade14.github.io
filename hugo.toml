@@ -1,0 +1,156 @@
+# 网站总设定。上线前要改 baseURL（见 README.md）。
+baseURL = "https://example.org/"
+theme = "PaperMod"
+defaultContentLanguage = "ja"
+defaultContentLanguageInSubdir = true
+enableRobotsTXT = true
+enableEmoji = false
+disableLanguages = ["en"]   # 英文版暂不公开；要上线时删掉这一行
+
+[taxonomies]
+  category = "categories"
+  tag = "tags"
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]   # JSON 用于站内搜索
+
+[pagination]
+  pagerSize = 10
+
+[params]
+  env = "production"
+  mainSections = ["articles"]
+  author = "Spade14"
+  defaultTheme = "auto"       # 跟随读者系统的亮/暗模式
+  ShowReadingTime = true
+  ShowToc = true
+  TocOpen = false
+  ShowBreadCrumbs = true
+  ShowPostNavLinks = true
+  ShowCodeCopyButtons = true
+  ShowShareButtons = false
+  ShowRssButtonInSectionTermList = true
+  DateFormat = "2006-01-02"
+  [params.fuseOpts]
+    keys = ["title", "permalink", "summary", "content"]
+
+[languages]
+  [languages.ja]
+    contentDir = "content/ja"
+    label = "日本語"
+    locale = "ja-JP"
+    title = "ブリッジ定量モデル研究室"
+    weight = 1
+    [languages.ja.params.homeInfoParams]
+      Title = "ブリッジ定量モデル研究室"
+      Content = "ブリッジの定量研究とモデルを置いています。実戦での効果は甚だ疑わしく、研究しているものがまだブリッジと呼べるのか、筆者にも確信がありません。"
+    [[languages.ja.menus.main]]
+      identifier = "categories"
+      name = "カテゴリ"
+      pageRef = "/categories"
+      weight = 10
+    [[languages.ja.menus.main]]
+      identifier = "tags"
+      name = "タグ"
+      pageRef = "/tags"
+      weight = 20
+    [[languages.ja.menus.main]]
+      identifier = "archives"
+      name = "アーカイブ"
+      pageRef = "/archives"
+      weight = 30
+    [[languages.ja.menus.main]]
+      identifier = "search"
+      name = "検索"
+      pageRef = "/search"
+      weight = 40
+    [[languages.ja.menus.main]]
+      identifier = "about"
+      name = "このサイトについて"
+      pageRef = "/about"
+      weight = 50
+
+  [languages.en]
+    contentDir = "content/en"
+    label = "English"
+    locale = "en-US"
+    title = "Bridge Research Notes"
+    weight = 2
+    [languages.en.params.homeInfoParams]
+      Title = "Bridge Research Notes"
+      Content = "Using double-dummy simulation and small game models to look at hand evaluation and bidding in numbers."
+    [[languages.en.menus.main]]
+      identifier = "categories"
+      name = "Categories"
+      pageRef = "/categories"
+      weight = 10
+    [[languages.en.menus.main]]
+      identifier = "tags"
+      name = "Tags"
+      pageRef = "/tags"
+      weight = 20
+    [[languages.en.menus.main]]
+      identifier = "archives"
+      name = "Archive"
+      pageRef = "/archives"
+      weight = 30
+    [[languages.en.menus.main]]
+      identifier = "search"
+      name = "Search"
+      pageRef = "/search"
+      weight = 40
+    [[languages.en.menus.main]]
+      identifier = "about"
+      name = "About"
+      pageRef = "/about"
+      weight = 50
+
+  [languages.zh]
+    contentDir = "content/zh"
+    label = "中文"
+    locale = "zh-CN"
+    title = "桥牌定量模型研究室"
+    weight = 3
+    [languages.zh.params.homeInfoParams]
+      Title = "桥牌定量模型研究室"
+      Content = "这里存放一些桥牌的定量研究和模型。实战效果堪忧，甚至我都不确定研究的东西还能不能叫桥牌。"
+    [[languages.zh.menus.main]]
+      identifier = "categories"
+      name = "分类"
+      pageRef = "/categories"
+      weight = 10
+    [[languages.zh.menus.main]]
+      identifier = "tags"
+      name = "标签"
+      pageRef = "/tags"
+      weight = 20
+    [[languages.zh.menus.main]]
+      identifier = "archives"
+      name = "归档"
+      pageRef = "/archives"
+      weight = 30
+    [[languages.zh.menus.main]]
+      identifier = "search"
+      name = "搜索"
+      pageRef = "/search"
+      weight = 40
+    [[languages.zh.menus.main]]
+      identifier = "about"
+      name = "关于"
+      pageRef = "/about"
+      weight = 50
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.extensions]
+      [markup.goldmark.extensions.passthrough]
+        enable = true
+        [markup.goldmark.extensions.passthrough.delimiters]
+          block = [['\[', '\]'], ['$$', '$$']]
+          inline = [['\(', '\)'], ['$', '$']]
+    [markup.goldmark.renderer]
+      unsafe = false
+
+[caches]
+  [caches.images]
+    dir = ":cacheDir/images"

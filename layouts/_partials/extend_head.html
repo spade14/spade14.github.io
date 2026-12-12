@@ -1,0 +1,4 @@
+{{- /* 文章里有公式时加载 KaTeX 样式（公式在构建时已转成 HTML） */ -}}
+{{- if and .IsPage (strings.Contains .Content "class=\"katex") }}
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css" crossorigin="anonymous">
+{{- end }}

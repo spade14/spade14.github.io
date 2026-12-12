@@ -1,0 +1,35 @@
+{{- /*
+  四家牌：{{< deal n="AK52.KJ3.Q84.A96" e="..." s="..." w="..." dealer="N" vul="None" title="说明" >}}
+  只给出部分方位也可以（比如只有 n 和 s）。
+  每手顺序：黑桃.红心.方块.梅花；T 表示 10。
+*/ -}}
+{{- $pos := slice "n" "w" "e" "s" -}}
+{{- range $pos }}
+  {{- with $.Get . }}
+    {{- $c := len (replaceRE `[^AKQJT2-9akqjt]` "" .) -}}
+    {{- if ne $c 13 }}{{ warnf "牌型张数不是13张（%d张）：%q  位置：%s" $c . $.Position }}{{ end -}}
+  {{- end }}
+{{- end -}}
+<figure class="bh-deal-fig">
+<div class="bh-deal">
+  {{- range $pos }}
+    {{- $p := . }}
+    {{- with $.Get $p }}
+    <div class="bh-seat bh-seat-{{ $p }}">
+      <div class="bh-name">{{ T (index (dict "n" "north" "e" "east" "s" "south" "w" "west") $p) }}</div>
+      <div class="bh-hand">{{ partial "bridge-suit-lines.html" . }}</div>
+    </div>
+    {{- end }}
+  {{- end }}
+  <div class="bh-table" aria-hidden="true">
+    <span class="bh-tn">{{ T "north" }}</span><span class="bh-tw">{{ T "west" }}</span><span class="bh-te">{{ T "east" }}</span><span class="bh-ts">{{ T "south" }}</span>
+  </div>
+</div>
+{{- if or (.Get "dealer") (.Get "vul") (.Get "title") }}
+<figcaption>
+  {{- with .Get "title" }}{{ . }}{{ end }}
+  {{- with .Get "dealer" }} · {{ T "dealer" }}: {{ T (index (dict "N" "north" "E" "east" "S" "south" "W" "west") (upper .)) }}{{ end }}
+  {{- with .Get "vul" }} · {{ T "vul" }}: {{ . }}{{ end }}
+</figcaption>
+{{- end }}
+</figure>
