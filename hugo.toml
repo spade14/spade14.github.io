@@ -5,7 +5,6 @@ defaultContentLanguage = "ja"
 defaultContentLanguageInSubdir = true
 enableRobotsTXT = true
 enableEmoji = false
-disableLanguages = ["en"]   # 英文版暂不公开；要上线时删掉这一行
 
 [taxonomies]
   category = "categories"
@@ -76,11 +75,11 @@ disableLanguages = ["en"]   # 英文版暂不公开；要上线时删掉这一�
     contentDir = "content/en"
     label = "English"
     locale = "en-US"
-    title = "Bridge Research Notes"
+    title = "Quantitative Bridge Lab"
     weight = 2
     [languages.en.params.homeInfoParams]
-      Title = "Bridge Research Notes"
-      Content = "Using double-dummy simulation and small game models to look at hand evaluation and bidding in numbers."
+      Title = "Quantitative Bridge Lab"
+      Content = "Quantitative research and models on contract bridge. Their value at the table is highly doubtful, and even the author isn't sure that what is studied here still counts as bridge."
     [[languages.en.menus.main]]
       identifier = "categories"
       name = "Categories"
