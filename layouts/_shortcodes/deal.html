@@ -29,7 +29,7 @@
 <figcaption>
   {{- with .Get "title" }}{{ . }}{{ end }}
   {{- with .Get "dealer" }} · {{ T "dealer" }}: {{ T (index (dict "N" "north" "E" "east" "S" "south" "W" "west") (upper .)) }}{{ end }}
-  {{- with .Get "vul" }} · {{ T "vul" }}: {{ . }}{{ end }}
+  {{- with .Get "vul" }}{{ $v := . }} · {{ T "vul" }}: {{ with T (printf "vul_%s" (lower $v)) }}{{ . }}{{ else }}{{ $v }}{{ end }}{{ end }}
 </figcaption>
 {{- end }}
 </figure>
