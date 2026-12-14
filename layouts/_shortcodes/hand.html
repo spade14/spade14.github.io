@@ -1,11 +1,12 @@
 {{- /*
   单手牌：{{< hand cards="AK52.KJ3.Q84.A96" title="说明文字" >}}（title 可省略）
   也可以只写一个参数：{{< hand "AK52.KJ3.Q84.A96" >}}
-  顺序：黑桃.红心.方块.梅花；T 表示 10；空花色写 - 或留空
+  顺序：黑桃.红心.方块.梅花；T 表示 10；x 表示任意小牌（如 "QTxx.KTx.Axx.xxx"）；空花色写 - 或留空
+  不到 13 张的残局：加 partial="true" 就不检查张数
 */ -}}
 {{- $h := cond .IsNamedParams (.Get "cards") (.Get 0) -}}
-{{- $n := len (replaceRE `[^AKQJT2-9akqjt]` "" $h) -}}
-{{- if ne $n 13 }}{{ warnf "牌型张数不是13张（%d张）：%q  位置：%s" $n $h .Position }}{{ end -}}
+{{- $n := len (replaceRE `[^AKQJT2-9akqjtXx]` "" $h) -}}
+{{- if and (ne $n 13) (not (and .IsNamedParams (.Get "partial"))) }}{{ warnf "牌型张数不是13张（%d张）：%q  位置：%s（残局请加 partial=\"true\"）" $n $h .Position }}{{ end -}}
 <figure class="bh-hand-fig">
   <div class="bh-hand">{{ partial "bridge-suit-lines.html" $h }}</div>
   {{- with .Get "title" }}<figcaption>{{ . }}</figcaption>{{ end }}

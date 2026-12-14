@@ -1,13 +1,18 @@
 {{- /*
   四家牌：{{< deal n="AK52.KJ3.Q84.A96" e="..." s="..." w="..." dealer="N" vul="None" title="说明" >}}
   只给出部分方位也可以（比如只有 n 和 s）。
-  每手顺序：黑桃.红心.方块.梅花；T 表示 10。
+  每手顺序：黑桃.红心.方块.梅花；T 表示 10；x 表示任意小牌。
+  残局图（每家不到 13 张）：加 partial="true"，这时只检查给出的各家张数是否相同。
 */ -}}
 {{- $pos := slice "n" "w" "e" "s" -}}
+{{- $partial := .Get "partial" -}}
+{{- $first := -1 -}}
 {{- range $pos }}
   {{- with $.Get . }}
-    {{- $c := len (replaceRE `[^AKQJT2-9akqjt]` "" .) -}}
-    {{- if ne $c 13 }}{{ warnf "牌型张数不是13张（%d张）：%q  位置：%s" $c . $.Position }}{{ end -}}
+    {{- $c := len (replaceRE `[^AKQJT2-9akqjtXx]` "" .) -}}
+    {{- if $partial }}
+      {{- if lt $first 0 }}{{ $first = $c }}{{ else if ne $c $first }}{{ warnf "残局图各家张数不同（%d 张对 %d 张）：%q  位置：%s" $c $first . $.Position }}{{ end -}}
+    {{- else if ne $c 13 }}{{ warnf "牌型张数不是13张（%d张）：%q  位置：%s（残局图请加 partial=\"true\"）" $c . $.Position }}{{ end -}}
   {{- end }}
 {{- end -}}
 <figure class="bh-deal-fig">

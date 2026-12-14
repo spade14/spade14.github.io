@@ -1,10 +1,10 @@
-{{- /* 输入：一手牌字符串 "黑桃.红心.方块.梅花"，如 "AK52.KJ3.Q84.A96"；T 显示为 10，空花色显示 — */ -}}
+{{- /* 输入：一手牌字符串 "黑桃.红心.方块.梅花"，如 "AK52.KJ3.Q84.A96"；T 显示为 10，x 表示任意小牌（显示为小写 x），空花色显示 — */ -}}
 {{- $parts := split . "." -}}
 {{- $syms := slice "♠" "♥" "♦" "♣" -}}
 {{- $cls := slice "s" "h" "d" "c" -}}
 {{- range $i, $sym := $syms -}}
   {{- $cards := index $parts $i | default "" | strings.TrimSpace | upper -}}
-  {{- $shown := cond (eq $cards "") "—" (replace $cards "T" "10") -}}
+  {{- $shown := cond (eq $cards "") "—" (replace (replace $cards "T" "10") "X" "x") -}}
   {{- if eq $cards "-" }}{{ $shown = "—" }}{{ end -}}
   <div class="bh-line"><span class="bh-suit bh-{{ index $cls $i }}">{{ $sym }}</span><span class="bh-cards">{{ $shown }}</span></div>
 {{- end -}}

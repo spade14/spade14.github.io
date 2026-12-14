@@ -74,7 +74,7 @@ Qx 双张到底有多大的影响？我们可以继续在上述条件下估算�
 
 同伴开叫 1NT，你拿这手牌准备怎么办？
 
-> ♠Q10xx ♥K10x ♦Axx ♣xxx
+{{< hand cards="QTxx.KTx.Axx.xxx" >}}
 
 1. 问高花，找黑桃配合；
 2. 索性直接叫 3NT；
@@ -108,7 +108,7 @@ Qx 双张到底有多大的影响？我们可以继续在上述条件下估算�
 
 同样的思路，作为开叫人，如果你拿：
 
-> ♠xxxx ♥AQx ♦KQ10 ♣KQ10
+{{< hand cards="xxxx.AQx.KQT.KQT" >}}
 
 | 北 | 东 | 南 | 西 |
 |---|---|---|---|
@@ -121,7 +121,7 @@ Qx 双张到底有多大的影响？我们可以继续在上述条件下估算�
 
 有时你拿这样的牌：
 
-> ♠Kxxx ♥xxxx ♦x ♣Axxx
+{{< hand cards="Kxxx.xxxx.x.Axxx" >}}
 
 同伴开叫 1NT，你该怎么办？
 
@@ -137,19 +137,19 @@ Qx 双张到底有多大的影响？我们可以继续在上述条件下估算�
 
 而选择 2 与选择 3 的边界线大约是：
 
-> ♠K10xx ♥10xxx ♦x ♣Axxx
+{{< hand cards="KTxx.Txxx.x.Axxx" >}}
 
 两者都比 pass 1NT 要好。
 
 如果你是草花单张的 4441，由于多了一个 pass 掉同伴 2♦ 的选择，你可以再激进一点点。拿
 
-> ♠QJxx ♥Qxxx ♦Qxxx ♣x
+{{< hand cards="QJxx.Qxxx.Qxxx.x" >}}
 
 出来叫 Stayman，也是勉强可以接受的。
 
 而如果你是某门高花单张，找到配合的机会一下子降低了不少，应该谨慎一些。假设你黑桃单张，Stayman 的边界线大约是：
 
-> ♠x ♥Q9xx ♦Axxx ♣Qxxx
+{{< hand cards="x.Q9xx.Axxx.Qxxx" >}}
 
 找到红心配合就直接叫 4♥，听到同伴的 2♦ 就准备 pass，这样稍稍要好于 2NT 邀请。
 
