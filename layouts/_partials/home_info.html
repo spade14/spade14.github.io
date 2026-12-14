@@ -1,0 +1,70 @@
+{{- /* 改自 PaperMod：首页顶部的简介 + 按分类排列的“目录”。目录下面仍是原来铺开的文章列表。
+     分类按 categories/<名>/_index.md 的 weight 排序；分类内文章按日期从旧到新（连载顺序）。
+     没有文章的分类不列出；没有归类的文章放在最后“其他”。 */ -}}
+{{- with site.Params.homeInfoParams }}
+<article class="first-entry home-info">
+    <header class="entry-header">
+        <h1>{{ .Title | markdownify }}</h1>
+    </header>
+    <div class="entry-content md-content">
+        {{ $opts := dict "display" "block" }}
+        {{ .Content | $.Page.RenderString $opts }}
+    </div>
+    <footer class="entry-footer">
+        {{ partial "social_icons.html" (dict "align" site.Params.homeInfoParams.AlignSocialIconsTo) }}
+    </footer>
+</article>
+{{- end -}}
+
+{{- $lang := site.Language.Lang }}
+{{- $L := dict
+    "zh" (dict "toc" "目录" "other" "其他")
+    "ja" (dict "toc" "目次" "other" "その他")
+    "en" (dict "toc" "Contents" "other" "Other") }}
+{{- $t := index $L $lang | default (index $L "en") }}
+{{- $articles := where site.RegularPages "Type" "in" site.Params.mainSections }}
+{{- $articles = where $articles "Params.hiddenInHomeList" "!=" "true" }}
+
+<style>
+.home-toc { background: var(--entry); border: 1px solid var(--border); border-radius: var(--radius);
+            padding: 18px 22px; margin-bottom: var(--gap); }
+.home-toc > h2 { font-size: 1.3rem; margin: 0 0 8px; }
+.home-toc h3 { font-size: 1.05rem; margin: 14px 0 4px; }
+.home-toc h3 a { box-shadow: none; }
+.home-toc ul { list-style: none; padding: 0 0 0 1em; margin: 0; }
+.home-toc li { display: flex; gap: 12px; align-items: baseline; padding: 3px 0; }
+.home-toc li a { flex: 1; }
+.home-toc li time { color: var(--secondary); font-size: .85rem; white-space: nowrap; }
+</style>
+
+{{- if $articles }}
+<nav class="home-toc">
+  <h2>{{ $t.toc }}</h2>
+  {{- $seen := slice }}
+  {{- with site.GetPage "/categories" }}
+  {{- range .Pages.ByWeight }}
+    {{- $cat := . }}
+    {{- $list := where $cat.Pages "Type" "in" site.Params.mainSections }}
+    {{- if $list }}
+    <h3><a href="{{ $cat.Permalink }}">{{ $cat.Title }}</a></h3>
+    <ul>
+      {{- range $list.ByDate }}
+      {{- $seen = $seen | append .RelPermalink }}
+      <li><a href="{{ .Permalink }}">{{ .Title }}</a><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time></li>
+      {{- end }}
+    </ul>
+    {{- end }}
+  {{- end }}
+  {{- end }}
+  {{- $rest := slice }}
+  {{- range $articles }}{{ if not (in $seen .RelPermalink) }}{{ $rest = $rest | append . }}{{ end }}{{ end }}
+  {{- if $rest }}
+    <h3>{{ $t.other }}</h3>
+    <ul>
+      {{- range $rest.ByDate }}
+      <li><a href="{{ .Permalink }}">{{ .Title }}</a><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time></li>
+      {{- end }}
+    </ul>
+  {{- end }}
+</nav>
+{{- end }}
