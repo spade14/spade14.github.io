@@ -1,7 +1,7 @@
 ---
 title: "About"
 ---
-Welcome! I'm Spade14. By day I do quantitative investment research; the rest of the time I play bridge and sing.
+Welcome! I'm Spade14. I work in quantitative investment research, and outside of work I enjoy bridge and music.
 
 This site collects my bridge research. Some articles lean heavily on mathematical models and read more like papers than hand analyses, so feel free to pick whatever interests you.
 
