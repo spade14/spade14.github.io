@@ -2,13 +2,11 @@
 title: "2NT – ? Should You Ask for a Minor?"
 date: 2026-12-19
 translationKey: "ask-minors"
-description: "Partner opens 2NT and you hold 5-4 in the minors. Should you look for 5♣ or 5♦? Part 1 is a double-dummy simulation from 2020, Part 2 a real hand from a master, and Part 3 plays 1,503 deals without seeing the other hands. The answer changes: with 5-4 in the minors, don't ask."
+description: "Partner opens 2NT and you hold 5-4 in the minors. Should you look for 5♣ or 5♦? Part 1 is a double-dummy simulation, Part 2 a real hand from a master, and Part 3 plays 1,503 deals without seeing the other hands. The answer changes: with 5-4 in the minors, don't ask."
 categories: ["bidding-games"]
 tags: ["2NT", "minor-suit ask", "opening lead", "double-dummy simulation", "single-dummy"]
 ---
 **The short answer: with 5-4 in the minors, don't ask. Just bid 3NT.** Double-dummy, it is a close call when you have a singleton spade. Played single-dummy, where nobody sees the other hands, asking lost on all three hands I tried, by 0.98 IMPs a board on average.
-
-Parts 1 and 2 were first written in August 2020, Part 3 in December 2026.
 
 ## Part 1: The world of double-dummy simulation
 
