@@ -69,13 +69,13 @@ You are playing in a tournament and pick up:
 
 You count 22 points and open 2NT, showing a good 20 to 22. Partner raises to 3NT. Your hand is probably already drifting toward the pass card while you silently pray they don't lead a heart.
 
-But the player holding these cards was Peter Fredin of Sweden, a sharp and wildly imaginative master. An auction as ordinary as 2NT–3NT–pass was never going to satisfy him.
+But the player holding these cards was a Swedish master, sharp and wildly imaginative. An auction as ordinary as 2NT–3NT–pass was never going to satisfy him.
 
 2NT – 3NT – ?
 
 Is there really anything other than pass?!
 
-Fredin bid 4NT, asking partner to pick a minor!
+The master bid 4NT, asking partner to pick a minor!
 
 Partner didn't get the message. Without much thought, and in under a second, 4NT was passed out. The two hands:
 
