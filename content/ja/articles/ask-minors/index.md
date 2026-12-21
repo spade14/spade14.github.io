@@ -3,7 +3,7 @@ title: "「2NT－？」 マイナーは聞くべきか？"
 date: 2026-12-19
 translationKey: "ask-minors"
 description: "2NT にマイナー 5-4。マイナーを聞くか、黙って 3NT か。"
-categories: ["bidding-games"]
+categories: ["scenarios"]
 tags: ["2NT", "マイナーを聞く", "オープニングリード", "ダブルダミー", "シングルダミー"]
 ---
 パートナーの 2NT オープンに、こちらはマイナー 5-4。3♠ でマイナーを聞いて 5♣/5♦ を探すか、それとも黙って 3NT か。

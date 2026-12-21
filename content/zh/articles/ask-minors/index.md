@@ -3,7 +3,7 @@ title: "2NT－？ 要不要问低花？"
 date: 2026-12-19
 translationKey: "ask-minors"
 description: "同伴开 2NT，你有 5-4 低花，问低花还是直接 3NT？"
-categories: ["bidding-games"]
+categories: ["scenarios"]
 tags: ["2NT", "问低花", "首攻", "双明手模拟", "单明手"]
 ---
 同伴开 2NT，你有 5-4 低花：用 3♠ 问低花找 5♣/5♦，还是直接叫 3NT？

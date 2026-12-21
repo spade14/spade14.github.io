@@ -3,7 +3,7 @@ title: "2NT – ? Should You Ask for a Minor?"
 date: 2026-12-19
 translationKey: "ask-minors"
 description: "Partner opens 2NT and you hold 5-4 in the minors. Ask for a minor, or just bid 3NT?"
-categories: ["bidding-games"]
+categories: ["scenarios"]
 tags: ["2NT", "minor-suit ask", "opening lead", "double-dummy simulation", "single-dummy"]
 ---
 Partner opens 2NT and you hold 5-4 in the minors. Do you ask with 3♠ and look for 5♣/5♦, or just bid 3NT?
