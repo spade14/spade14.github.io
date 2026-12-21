@@ -2,3 +2,9 @@
 {{- if and .IsPage (strings.Contains .Content "class=\"katex") }}
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css" crossorigin="anonymous">
 {{- end }}
+{{- /* 中文版新外观（先只用于中文版；日文、英文版不受影响） */ -}}
+{{- if eq site.Language.Lang "zh" }}
+{{- with resources.Get "css/zh-theme.css" | resources.Minify | resources.Fingerprint }}
+<link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">
+{{- end }}
+{{- end }}

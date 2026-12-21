@@ -1,0 +1,98 @@
+/* 中文版外观：牌桌绿 + 象牙白纸面，标题用宋体（衬线），正文仍用无衬线。
+   只在中文版加载（见 layouts/_partials/extend_head.html）。 */
+:root {
+  --theme: #f5f2ea;
+  --entry: #fffdf8;
+  --primary: #1c2620;
+  --secondary: #6b6c63;
+  --tertiary: #e3dccb;
+  --content: #26312b;
+  --border: #e6dfce;
+  --code-bg: #eee9dc;
+  --felt: #1f5c46;
+  --felt-deep: #163f31;
+  --gold: #c9a13b;
+  --heart: #c0392b;
+  --accent: #1f5c46;
+  --serif: "Noto Serif SC", "Source Han Serif SC", "Source Han Serif CN", "Songti SC", "STSong", "SimSun", Georgia, serif;
+}
+:root[data-theme="dark"] {
+  --theme: #111915;
+  --entry: #18231e;
+  --primary: #ece6d6;
+  --secondary: #9ea69e;
+  --tertiary: #2b3932;
+  --content: #d4cfc1;
+  --border: #25332c;
+  --code-bg: #213029;
+  --code-block-bg: #18231e;
+  --felt: #1d5843;
+  --felt-deep: #12382b;
+  --gold: #e0b44c;
+  --heart: #ff6b66;
+  --accent: #7cc6a0;
+}
+
+/* 顶部四色细条（♠♥♦♣） */
+.header { border-top: 4px solid; border-image: linear-gradient(90deg, var(--felt) 0 25%, var(--heart) 25% 50%, var(--gold) 50% 75%, var(--primary) 75% 100%) 1; }
+.logo a { display: inline-flex; align-items: center; gap: 10px; font-family: var(--serif); font-weight: 700; letter-spacing: .02em; }
+.logo a img { border-radius: 7px; margin-inline-end: 0; }
+#menu a { font-size: 15px; }
+#menu .active { border-bottom-color: var(--felt); }
+
+/* 标题统一用宋体 */
+h1, h2, h3, .post-title, .entry-header h2, .home-toc h2 { font-family: var(--serif); }
+
+/* 首页标题区 */
+.home-hero {
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 24px;
+  min-height: 0; margin: calc(var(--gap) * 1.2) 0 calc(var(--gap) * 1.5);
+  padding: clamp(22px, 5vw, 40px);
+  border-radius: 14px; color: #f4efe1;
+  background:
+    radial-gradient(120% 140% at 15% 0%, rgba(255,255,255,.10), transparent 60%),
+    linear-gradient(160deg, var(--felt), var(--felt-deep));
+  box-shadow: 0 10px 30px -18px rgba(0,0,0,.6);
+}
+.home-hero .entry-header h1 { color: #fbf7ea; font-size: clamp(26px, 5.4vw, 38px); line-height: 1.2; margin: 0; }
+.home-hero .entry-header { -webkit-line-clamp: unset; }
+.home-hero .entry-content { color: #dfe8df; font-size: 15.5px; line-height: 1.8; margin-top: 14px; }
+.home-hero .entry-content p { color: inherit; }
+.hero-card {
+  width: clamp(92px, 22vw, 168px); height: auto; transform: rotate(6deg);
+  filter: drop-shadow(0 12px 16px rgba(0,0,0,.35));
+}
+
+/* 目录卡片 */
+.home-toc { border-radius: 12px; border-color: var(--border); }
+.home-toc > h2 { letter-spacing: .1em; }
+.home-toc h3 { display: flex; align-items: baseline; gap: 8px; }
+.home-toc h3 a { color: var(--primary); }
+.toc-suit { font-family: Georgia, serif; font-size: 1.05em; line-height: 1; }
+.toc-suit-0, .toc-suit-3 { color: var(--felt); }
+.toc-suit-1, .toc-suit-2 { color: var(--heart); }
+:root[data-theme="dark"] .toc-suit-0, :root[data-theme="dark"] .toc-suit-3 { color: var(--accent); }
+.home-toc li a { transition: color .15s; }
+.home-toc li a:hover { color: var(--accent); }
+
+/* 文章列表 */
+.post-entry { border-radius: 12px; border: 1px solid var(--border); border-inline-start: 4px solid var(--border); transition: border-color .15s, transform .15s; }
+.post-entry:hover { border-inline-start-color: var(--felt); transform: none; }
+.post-entry .entry-header h2 { font-size: 22px; line-height: 1.4; }
+:root[data-theme="dark"] .post-entry:hover { border-inline-start-color: var(--accent); }
+
+/* 文章页 */
+.post-title { font-size: clamp(26px, 5vw, 36px); line-height: 1.3; }
+.post-content h2 { padding-bottom: .35em; border-bottom: 1px solid var(--border); }
+.post-content h2::before { content: "♠"; color: var(--felt); font-size: .8em; margin-inline-end: .45em; position: relative; top: -.08em; }
+:root[data-theme="dark"] .post-content h2::before { color: var(--accent); }
+.post-content a { color: var(--accent); box-shadow: 0 1px 0 color-mix(in srgb, var(--accent) 45%, transparent); }
+.post-content blockquote { border-inline-start: 3px solid var(--gold); background: var(--entry); padding: .6em 1em; border-radius: 0 8px 8px 0; }
+.post-content table th { background: var(--code-bg); }
+.post-tags a { border-color: var(--border); }
+.toc { border-radius: 10px; }
+
+@media (max-width: 600px) {
+  .home-hero { gap: 14px; border-radius: 12px; }
+  .home-hero .entry-content { font-size: 14.5px; }
+}

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Spade14">
+  <rect width="100" height="100" rx="22" fill="#1f5c46"/>
+  <g transform="translate(6 4) scale(.88)">
+    <path d="M50 4 C44 16 30 28 20 38 C8 50 6 62 12 71 C19 82 35 83 45 74 C44 84 40 91 33 96 L67 96 C60 91 56 84 55 74 C65 83 81 82 88 71 C94 62 92 50 80 38 C70 28 56 16 50 4 Z" fill="#f6f1e3"/>
+  </g>
+  <text x="50" y="67" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-weight="700" font-size="28" letter-spacing="-1" fill="#1f5c46">14</text>
+</svg>

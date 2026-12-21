@@ -112,6 +112,13 @@ enableEmoji = false
     locale = "zh-CN"
     title = "桥牌定量模型研究室"
     weight = 3
+    # 中文版：页眉小标志、网页图标、手机浏览器顶栏颜色
+    [languages.zh.params.label]
+      icon = "images/spade14.svg"
+      iconHeight = 30
+    [languages.zh.params.assets]
+      favicon = "images/spade14.svg"
+      theme_color = "#1f5c46"
     [languages.zh.params.homeInfoParams]
       Title = "桥牌定量模型研究室"
       Content = "这里存放一些桥牌的定量研究和模型。实战效果堪忧，甚至我都不确定研究的东西还能不能叫桥牌。"

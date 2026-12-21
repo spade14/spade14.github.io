@@ -2,6 +2,21 @@
      分类按 categories/<名>/_index.md 的 weight 排序；分类内文章按日期从旧到新（连载顺序）。
      没有文章的分类不列出；没有归类的文章放在最后“其他”。 */ -}}
 {{- with site.Params.homeInfoParams }}
+{{- if eq site.Language.Lang "zh" }}
+{{- /* 中文版新首页：绿色牌桌底色的标题区 + 原创 Spade14 牌面图 */}}
+<article class="first-entry home-info home-hero">
+    <div class="hero-text">
+        <header class="entry-header">
+            <h1>{{ .Title | markdownify }}</h1>
+        </header>
+        <div class="entry-content md-content">
+            {{ $opts := dict "display" "block" }}
+            {{ .Content | $.Page.RenderString $opts }}
+        </div>
+    </div>
+    <img class="hero-card" src="{{ "images/spade14-card.svg" | absURL }}" alt="Spade14" width="260" height="360">
+</article>
+{{- else }}
 <article class="first-entry home-info">
     <header class="entry-header">
         <h1>{{ .Title | markdownify }}</h1>
@@ -14,6 +29,7 @@
         {{ partial "social_icons.html" (dict "align" site.Params.homeInfoParams.AlignSocialIconsTo) }}
     </footer>
 </article>
+{{- end }}
 {{- end -}}
 
 {{- $lang := site.Language.Lang }}
@@ -42,11 +58,13 @@
   <h2>{{ $t.toc }}</h2>
   {{- $seen := slice }}
   {{- with site.GetPage "/categories" }}
+  {{- $suits := slice "♠" "♥" "♦" "♣" }}
+  {{- $n := 0 }}
   {{- range .Pages.ByWeight }}
     {{- $cat := . }}
     {{- $list := where $cat.Pages "Type" "in" site.Params.mainSections }}
     {{- if $list }}
-    <h3><a href="{{ $cat.Permalink }}">{{ $cat.Title }}</a></h3>
+    <h3>{{ if eq $lang "zh" }}<span class="toc-suit toc-suit-{{ mod $n 4 }}" aria-hidden="true">{{ index $suits (mod $n 4) }}</span>{{ end }}{{ $n = add $n 1 }}<a href="{{ $cat.Permalink }}">{{ $cat.Title }}</a></h3>
     <ul>
       {{- range $list.ByDate }}
       {{- $seen = $seen | append .RelPermalink }}
