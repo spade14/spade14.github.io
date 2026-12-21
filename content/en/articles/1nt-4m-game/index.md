@@ -1,6 +1,6 @@
 ---
 title: "1NT – ? Where Is the Line for Game in a Major?"
-date: 2020-06-30
+date: 2026-12-15T09:53:00+09:00
 translationKey: "1nt-4m-game"
 description: "Extending Regression Points to suit contracts: what trump and side-suit honors are worth, how much to deduct for 4333 and doubleton Qx, whether to use Stayman with a 4333 four-card major, and Stayman with shapely hands."
 categories: ["card-value"]

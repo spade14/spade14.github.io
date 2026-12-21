@@ -1,6 +1,6 @@
 ---
 title: "2NT－？ 要不要问低花？"
-date: 2026-12-19
+date: 2026-12-20T00:28:00+09:00
 translationKey: "ask-minors"
 description: "同伴开 2NT，你有 5-4 低花，问低花还是直接 3NT？"
 categories: ["scenarios"]

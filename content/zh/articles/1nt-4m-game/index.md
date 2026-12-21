@@ -1,6 +1,6 @@
 ---
 title: "1NT－？ 4M 进局的边界线在哪里？"
-date: 2020-06-30
+date: 2026-12-14T22:51:00+09:00
 translationKey: "1nt-4m-game"
 description: "把上一篇的回归算点法推广到有将定约：将牌和边花的大牌各值多少、4333 和 Qx 双张该扣几点、4333 四张高花要不要问高花，以及形状牌的 Stayman 标准。"
 categories: ["card-value"]

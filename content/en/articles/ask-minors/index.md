@@ -1,6 +1,6 @@
 ---
 title: "2NT – ? Should You Ask for a Minor?"
-date: 2026-12-19
+date: 2026-12-20T00:53:00+09:00
 translationKey: "ask-minors"
 description: "Partner opens 2NT and you hold 5-4 in the minors. Ask for a minor, or just bid 3NT?"
 categories: ["scenarios"]

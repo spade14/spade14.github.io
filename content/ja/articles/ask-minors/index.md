@@ -1,6 +1,6 @@
 ---
 title: "「2NT－？」 マイナーは聞くべきか？"
-date: 2026-12-19
+date: 2026-12-20T10:09:00+09:00
 translationKey: "ask-minors"
 description: "2NT にマイナー 5-4。マイナーを聞くか、黙って 3NT か。"
 categories: ["scenarios"]

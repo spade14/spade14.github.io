@@ -1,6 +1,6 @@
 ---
 title: "1NT－？ 8点是否应该邀请？定量分析"
-date: 2020-06-13
+date: 2026-12-14T22:38:00+09:00
 translationKey: "1nt-8-invite"
 description: "用 10 万副双明手牌回归出各张大牌的“公允价值”（回归点 RP），再用它回答：同伴开 1NT，你有 8 点，要不要邀请？"
 categories: ["card-value"]

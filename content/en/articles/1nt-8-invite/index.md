@@ -1,6 +1,6 @@
 ---
 title: "1NT – ? Invite with 8 Points or Not? A Regression Answer"
-date: 2020-06-13
+date: 2026-12-15T09:52:00+09:00
 translationKey: "1nt-8-invite"
 description: "Regress double-dummy tricks on 100,000 deals to get a fair value for each honor (Regression Points, RP), then use it to decide whether 8 points should invite after partner's 1NT."
 categories: ["card-value"]
