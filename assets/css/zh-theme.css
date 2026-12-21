@@ -36,7 +36,7 @@
 /* 顶部四色细条（♠♥♦♣） */
 .header { border-top: 4px solid; border-image: linear-gradient(90deg, var(--felt) 0 25%, var(--heart) 25% 50%, var(--gold) 50% 75%, var(--primary) 75% 100%) 1; }
 .logo a { display: inline-flex; align-items: center; gap: 10px; font-family: var(--serif); font-weight: 700; letter-spacing: .02em; }
-.logo a img { border-radius: 7px; margin-inline-end: 0; }
+.logo a img { border-radius: 3px; margin-inline-end: 0; }
 #menu a { font-size: 15px; }
 #menu .active { border-bottom-color: var(--felt); }
 
