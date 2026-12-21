@@ -1,5 +1,5 @@
-/* 中文版外观：牌桌绿 + 象牙白纸面，标题用宋体（衬线），正文仍用无衬线。
-   只在中文版加载（见 layouts/_partials/extend_head.html）。 */
+/* 网站外观：牌桌绿 + 象牙白纸面，标题用衬线体（中文宋体、日文明朝），正文仍用无衬线。
+   三种语言共用（见 layouts/_partials/extend_head.html）。 */
 :root {
   --theme: #f5f2ea;
   --entry: #fffdf8;
@@ -16,6 +16,8 @@
   --accent: #1f5c46;
   --serif: "Noto Serif SC", "Source Han Serif SC", "Source Han Serif CN", "Songti SC", "STSong", "SimSun", Georgia, serif;
 }
+:root:lang(ja) { --serif: "Hiragino Mincho ProN", "Yu Mincho", "YuMincho", "Noto Serif JP", "Noto Serif CJK JP", "Source Han Serif JP", Georgia, serif; }
+:root:lang(en) { --serif: Georgia, "Times New Roman", serif; }
 :root[data-theme="dark"] {
   --theme: #111915;
   --entry: #18231e;
@@ -56,7 +58,7 @@ h1, h2, h3, .post-title, .entry-header h2, .home-toc h2 { font-family: var(--ser
 }
 .home-hero .entry-header h1 { color: #fbf7ea; font-size: clamp(26px, 5.4vw, 38px); line-height: 1.2; margin: 0; }
 .home-hero .entry-header { -webkit-line-clamp: unset; }
-.home-hero .entry-content { color: #dfe8df; font-size: 15.5px; line-height: 1.8; margin-top: 14px; }
+.home-hero .entry-content { color: #e6eee4; font-size: 18px; line-height: 1.8; margin-top: 16px; }
 .home-hero .entry-content p { color: inherit; }
 .hero-card {
   width: clamp(92px, 22vw, 168px); height: auto; transform: rotate(6deg);
@@ -94,5 +96,5 @@ h1, h2, h3, .post-title, .entry-header h2, .home-toc h2 { font-family: var(--ser
 
 @media (max-width: 600px) {
   .home-hero { gap: 14px; border-radius: 12px; }
-  .home-hero .entry-content { font-size: 14.5px; }
+  .home-hero .entry-content { font-size: 16px; }
 }
