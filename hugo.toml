@@ -48,6 +48,9 @@ enableEmoji = false
     locale = "ja-JP"
     title = "ブリッジ定量モデル研究室"
     weight = 1
+    [languages.ja.params]
+      images = ["images/og-card-ja.png"]   # 链接预览图（LinkedIn 等），1200x627 PNG，每种语言一张
+      description = "ブリッジの定量研究とモデル：ビッドとプレイのゲーム理論、ハンド評価、シミュレーション。実戦での効果は甚だ疑わしく、まだブリッジと呼べるのかも怪しいところです。"   # 链接预览、搜索引擎里的一句话介绍
     [languages.ja.params.homeInfoParams]
       Title = "ブリッジ定量モデル研究室"
       Content = "ブリッジの定量研究とモデルを置いています。実戦での効果は甚だ疑わしく、研究しているものがまだブリッジと呼べるのか、筆者にも確信がありません。"
@@ -83,6 +86,9 @@ enableEmoji = false
     locale = "en-US"
     title = "Quantitative Bridge Lab"
     weight = 2
+    [languages.en.params]
+      images = ["images/og-card-en.png"]   # 链接预览图（LinkedIn 等），1200x627 PNG，每种语言一张
+      description = "Quantitative research and models on contract bridge: bidding and play as games, hand evaluation, and simulation. Practical value doubtful; whether it still counts as bridge, even more so."   # 链接预览、搜索引擎里的一句话介绍
     [languages.en.params.homeInfoParams]
       Title = "Quantitative Bridge Lab"
       Content = "Quantitative research and models on contract bridge. Their value at the table is highly doubtful, and even the author isn't sure that what is studied here still counts as bridge."
@@ -118,6 +124,9 @@ enableEmoji = false
     locale = "zh-CN"
     title = "桥牌定量模型研究室"
     weight = 3
+    [languages.zh.params]
+      images = ["images/og-card-zh.png"]   # 链接预览图（LinkedIn 等），1200x627 PNG，每种语言一张
+      description = "桥牌的定量研究和模型：叫牌与打牌博弈、牌力评估、模拟分析。实战效果堪忧，还算不算桥牌更难说。"   # 链接预览、搜索引擎里的一句话介绍
     [languages.zh.params.homeInfoParams]
       Title = "桥牌定量模型研究室"
       Content = "这里存放一些桥牌的定量研究和模型。实战效果堪忧，甚至我都不确定研究的东西还能不能叫桥牌。"
