@@ -14,7 +14,7 @@ Partner opens a 15–17 1NT and you hold a balanced 8. Pass, invite, or bid 3NT?
 
 In [the earlier article](../1nt-8-invite/) I solved 100,000 deals double-dummy, with both North and South balanced, and regressed notrump tricks on the number of A, K, Q, J, 10 and 9 held. Scaled so that one suit adds up to 10, that gave Regression Points (RP): A 3.93, K 2.76, Q 1.72, J 0.97, 10 0.45, 9 0.17. 4-3-2-1 is about right, but it undervalues the 10.
 
-Using RP, the 8-point invite after 1NT had a neat range: invite with 8.15–8.67 vulnerable, 8.46–8.97 not vulnerable, and 8.81–9.45 at matchpoints.
+Using RP, the 8-point invite after 1NT had a neat range: invite with 8.10–8.57 vulnerable, 8.40–8.92 not vulnerable, and 8.81–9.42 at matchpoints (figures as corrected in December 2026).
 
 But in double dummy the defenders always find the best lead. This time I let MicroBridge (MB below) play the hands single-dummy. The opening leader only knows North-South's combined strength and that both hands are balanced, so it has to guess, like a human.
 
@@ -165,9 +165,9 @@ In IMPs per board: vulnerable at 8.12, the invite loses 0.13 IMP to pass and bea
 
 | | Earlier (double dummy) | Now (MB actual play) |
 |---|---|---|
-| Teams, vulnerable | invite 8.15–8.67 | no range: pass below 8.12, 3NT above |
-| Teams, not vulnerable | invite 8.46–8.97 | no range: pass below 8.44, 3NT above |
-| Pairs | invite 8.81–9.45 | invite 8.93–9.06 |
+| Teams, vulnerable | invite 8.10–8.57 | no range: pass below 8.12, 3NT above |
+| Teams, not vulnerable | invite 8.40–8.92 | no range: pass below 8.44, 3NT above |
+| Pairs | invite 8.81–9.42 | invite 8.93–9.06 |
 
 (The earlier ranges are in the old RP, the new ones in MB points. A typical 8-count averages 8.26.)
 

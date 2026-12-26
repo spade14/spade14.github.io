@@ -39,9 +39,11 @@ Take a natural 1NT as 14.50–17.49 RP, with opener accepting at 16.00 RP or mor
 
 | Condition | Invite with |
 |---|---|
-| Vulnerable | 8.15–8.67 RP |
-| Not vulnerable | 8.46–8.97 RP |
-| Matchpoints | 8.81–9.45 RP |
+| Vulnerable | 8.10–8.57 RP |
+| Not vulnerable | 8.40–8.92 RP |
+| Matchpoints | 8.81–9.42 RP |
+
+(Corrected December 2026: the original calculation had the opener's range shifted by half a bin. Recomputed with the actual distribution of balanced openers, the ranges move down slightly; the conclusion is unchanged.)
 
 Below the range, pass; above it, bid 3NT.
 
